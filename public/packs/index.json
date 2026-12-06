@@ -2,6 +2,16 @@
   "schema_version": 1,
   "packs": [
     {
+      "language_id": "en",
+      "display_name": "English",
+      "manifest": "en/manifest.json"
+    },
+    {
+      "language_id": "ru",
+      "display_name": "Russian",
+      "manifest": "ru/manifest.json"
+    },
+    {
       "language_id": "qaa",
       "display_name": "Synthetic UI preview (not vocabulary data)",
       "manifest": "qaa/manifest.json"
