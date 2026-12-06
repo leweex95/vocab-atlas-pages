@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "pack_version": "1.0.0",
+  "language_id": "ru",
+  "display_name": "Russian",
+  "direction": "ltr",
+  "default_locale": "ru-RU",
+  "pronunciation_variants": [
+    {
+      "id": "ru-RU",
+      "label": "Russian",
+      "locale": "ru-RU"
+    }
+  ],
+  "entry_count": 4702,
+  "assets": {
+    "entries": {
+      "path": "entries.json",
+      "sha256": "52f81c5176b7f544894345343eff34173c3cb8d49cea7e23d0a5a784b23429c7"
+    },
+    "clusters": {
+      "path": "clusters.json",
+      "sha256": "7170537da97cdaced28e17588929da91648a2b6812f0c8619c84c3ca0f90b9a1"
+    },
+    "neighbors": {
+      "path": "neighbors.json",
+      "sha256": "a385324bf0291dcab71f97c2aa0cbfb6afbb674676372d848907eae03d53c01b"
+    },
+    "sources": {
+      "path": "sources.json",
+      "sha256": "b40617a37e24bfb7c2c07dadd2223b31222297c4f5b83be064036f9db6ff6ffa"
+    },
+    "entries_worker": {
+      "path": "entries_worker.json",
+      "sha256": "0cf32e4dba4278119a3833d99333aa1f8aa941a2aee0078c2161b6bd6b30a2cd"
+    },
+    "neighbors_00": {
+      "path": "neighbors_00.json",
+      "sha256": "18bd42984f68e86b7842921d5f9f2da335336ee8c080ae58b88a48c428bbba6f"
+    },
+    "neighbors_01": {
+      "path": "neighbors_01.json",
+      "sha256": "20712bc8fa15ad156100ac4271e475de0cc0a3b888eb8124438993ee5a8e22be"
+    },
+    "neighbors_02": {
+      "path": "neighbors_02.json",
+      "sha256": "a61c899e4647f39855a742c02a21d1ba7d2b324b0e942fa26ed979fcabfc9f90"
+    },
+    "neighbors_03": {
+      "path": "neighbors_03.json",
+      "sha256": "6d6802c26738457e688f773eaf3db99f55e6d59690d988e6dfc528a854176637"
+    },
+    "neighbors_04": {
+      "path": "neighbors_04.json",
+      "sha256": "e6994555f1ed78710e86aa43803369fbde67cbac60b6b6a79c2bac3aec462c04"
+    },
+    "neighbors_05": {
+      "path": "neighbors_05.json",
+      "sha256": "69a81d5fe4ddc69c13ddf71196789ad8649b03c2c24861cbab7ec3f64511450a"
+    },
+    "neighbors_06": {
+      "path": "neighbors_06.json",
+      "sha256": "cb2c84907bde5c373e043206a27a239cf90950810c1913e4d3b1a29cb25736a8"
+    },
+    "neighbors_07": {
+      "path": "neighbors_07.json",
+      "sha256": "bb91caea64f540bf2623b4f03974bd0899f72112116455f1621c7dcf45acb826"
+    },
+    "neighbors_08": {
+      "path": "neighbors_08.json",
+      "sha256": "4f851f5404a18f17623c788e595d172caae81e87dd0d8e6baf300861d7b932b7"
+    },
+    "neighbors_09": {
+      "path": "neighbors_09.json",
+      "sha256": "a901e3f014d457ec0463fc96f92cd506f534e911c72360c0f80ec16b10ef5003"
+    },
+    "neighbors_0a": {
+      "path": "neighbors_0a.json",
+      "sha256": "5079244914b2341f4aa925804bb473499a0bf4573a2f54a1ff98a73c6d643472"
+    },
+    "neighbors_0b": {
+      "path": "neighbors_0b.json",
+      "sha256": "3a031e2eec9b5d42a15cd51e850090b2310408b3172582c92cd4fce1d8bb5b3e"
+    },
+    "neighbors_0c": {
+      "path": "neighbors_0c.json",
+      "sha256": "c423b5b52965eba60aa90b267b6ef978ba5ebe74e57e6451e61f848bacd6c0e8"
+    },
+    "neighbors_0d": {
+      "path": "neighbors_0d.json",
+      "sha256": "39d9236028408319a926aeec7c17194925ee748f9a6d6fc377bb20ee1a50c473"
+    },
+    "neighbors_0e": {
+      "path": "neighbors_0e.json",
+      "sha256": "f963cb89a05c0819271f065d8d3a013c13c5a892698156e3a91667191845b641"
+    },
+    "neighbors_0f": {
+      "path": "neighbors_0f.json",
+      "sha256": "b813bd0df75975401ad8c9fef3d5981c56b9b6be1620a3f628777e8abe5d0df6"
+    }
+  },
+  "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "build_seed": 17,
+  "assessment_prompt_version": "1",
+  "assessment_prompt_templates": [
+    "Расскажи о своём обычном дне и о том, что тебе нравится.",
+    "Опиши недавнюю ситуацию и объясни, что произошло дальше."
+  ],
+  "frequency_scale": "openrussian-wordlist-rank",
+  "assessment_topic_templates": [
+    "Расскажи о теме «{topic}» на конкретном примере.",
+    "Опиши ситуацию, связанную с темой «{topic}», и объясни, что ты сделал."
+  ]
+}

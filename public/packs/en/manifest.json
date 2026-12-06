@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "pack_version": "0.3.7",
+  "language_id": "en",
+  "display_name": "English",
+  "direction": "ltr",
+  "default_locale": "en-GB",
+  "pronunciation_variants": [
+    {
+      "id": "en-GB",
+      "label": "UK",
+      "locale": "en-GB"
+    },
+    {
+      "id": "en-US",
+      "label": "US",
+      "locale": "en-US"
+    }
+  ],
+  "entry_count": 10000,
+  "assets": {
+    "entries": {
+      "path": "entries.json",
+      "sha256": "0f625327df0e372a8462f9bc9552d655c55a009cf6deb3812518693a9d3819ef"
+    },
+    "clusters": {
+      "path": "clusters.json",
+      "sha256": "cbdece08ba5012353685a21fc5cb60ac0b157836f960a921e3848104499a7931"
+    },
+    "neighbors": {
+      "path": "neighbors.json",
+      "sha256": "0e848eee6af4a2635a8071d57e142cb0726fdde234d2187f7961b69b5b304e0d"
+    },
+    "sources": {
+      "path": "sources.json",
+      "sha256": "405eb7a3b4902584b8cb433043f11aeaed7c1e943a83f3b26453aa14ff1f97b2"
+    },
+    "entries_worker": {
+      "path": "entries_worker.json",
+      "sha256": "d6c0749fca5544829488f4fca0211a67724ec9db92c03342f4bfd9b4888bb84f"
+    },
+    "neighbors_00": {
+      "path": "neighbors_00.json",
+      "sha256": "ee454f8e9cd84412b9737cfcf92185d2c0ed787a1f3f2d54d8f9debc7590bd20"
+    },
+    "neighbors_01": {
+      "path": "neighbors_01.json",
+      "sha256": "0aeb79ca527c0da8a18203428cea6a05ee140063513d634ca6e3b5e57f3444c1"
+    },
+    "neighbors_02": {
+      "path": "neighbors_02.json",
+      "sha256": "54eb5168634e590b3584856dc090f00e3da65829b0605478d085243c14940066"
+    },
+    "neighbors_03": {
+      "path": "neighbors_03.json",
+      "sha256": "09821fed6200e0c388e896ab82487032bc5fa649dcaf530121d5aafa3e5ed664"
+    },
+    "neighbors_04": {
+      "path": "neighbors_04.json",
+      "sha256": "3b0c4b12faf83a45e592d1c7acabe9eeaca242a0e1d23f17c73b42af5dab7fa2"
+    },
+    "neighbors_05": {
+      "path": "neighbors_05.json",
+      "sha256": "607df9a98e6c5a12308eb7e7bbcfff9b4e2401c974e3f76f42b67c1dd339791c"
+    },
+    "neighbors_06": {
+      "path": "neighbors_06.json",
+      "sha256": "34fd2e783de41d35884b8122b4282b049dee7f56a4da69abe04d8f2477f477b2"
+    },
+    "neighbors_07": {
+      "path": "neighbors_07.json",
+      "sha256": "22ff87cd1b512e14456a6cf2f7afe9c54699115302b04ba583be04f552d35246"
+    },
+    "neighbors_08": {
+      "path": "neighbors_08.json",
+      "sha256": "50a917122c9710271cfaf76155f4d86038474727f874d7e65d7ad5309c8d3aaa"
+    },
+    "neighbors_09": {
+      "path": "neighbors_09.json",
+      "sha256": "a56c844774298e0464b5d3a72dd8dbfb22d605335792181664bcba56ad42231a"
+    },
+    "neighbors_0a": {
+      "path": "neighbors_0a.json",
+      "sha256": "26968094c2efba4fe784ed763f49a282a0694c9fbb0444999e1992e110165efc"
+    },
+    "neighbors_0b": {
+      "path": "neighbors_0b.json",
+      "sha256": "96381273d50d98aa578e5f44359bf8f001edeb19cafab6cd28503de993fd362d"
+    },
+    "neighbors_0c": {
+      "path": "neighbors_0c.json",
+      "sha256": "15de846ca71d007bc8bc16869b6d10ebec264f00ef572aa514dfebdbcef332b7"
+    },
+    "neighbors_0d": {
+      "path": "neighbors_0d.json",
+      "sha256": "2d064d5550ab16028a34fa4d4a9caa4812217220392abde10307fc671f7e07e0"
+    },
+    "neighbors_0e": {
+      "path": "neighbors_0e.json",
+      "sha256": "4b55a947eb04496b08ea3cd9f131575d1dc396f345e0e65a5d5760157f36c8ba"
+    },
+    "neighbors_0f": {
+      "path": "neighbors_0f.json",
+      "sha256": "7d454b14c61f526f9edaa8da9f1ee37723b2ae9defae5fff315de5c0375bf70d"
+    }
+  },
+  "embedding_model": "intfloat/multilingual-e5-small@614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "build_seed": 17,
+  "assessment_prompt_version": "1",
+  "assessment_prompt_templates": [
+    "Describe a recent decision and explain why it mattered.",
+    "Tell a short story about a plan that changed and what you learned."
+  ],
+  "frequency_scale": "wordfreq-zipf",
+  "assessment_topic_templates": [
+    "Tell me about an experience connected to {topic}. What happened, and what mattered to you?",
+    "Describe a specific situation connected to {topic}. Walk through what you did and the steps or tools involved.",
+    "Choose one concrete example connected to {topic}. Explain how it works, what can go wrong, and how you would handle it."
+  ],
+  "cefr_coverage": {
+    "source_matched": 5215,
+    "inherited": 133,
+    "unclassified": 4652
+  }
+}
