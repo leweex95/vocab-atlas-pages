@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "packs": [
+    {
+      "language_id": "qaa",
+      "display_name": "Synthetic UI preview (not vocabulary data)",
+      "manifest": "qaa/manifest.json"
+    }
+  ]
+}
